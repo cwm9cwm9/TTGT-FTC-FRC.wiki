@@ -14,8 +14,6 @@ Follow the numbered steps in numbered order:
 	
 etc.
 
-![[mainToRobot.png]]
-
 ```
 @startuml
 skinparam useBetaStyle true
