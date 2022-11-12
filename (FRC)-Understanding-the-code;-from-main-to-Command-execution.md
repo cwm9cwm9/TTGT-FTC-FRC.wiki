@@ -3,6 +3,7 @@ works, assuming you have a cursory understanding of how the robot is supposed to
 
 Follow the numbered steps in numbered order:
 
+```
 1
 2
 	2.1
@@ -13,6 +14,7 @@ Follow the numbered steps in numbered order:
 	3.1
 	
 etc.
+```
 
 ```
 @startuml
