@@ -17,4 +17,4 @@ There are no tutorials contained in this guide.
 
 ### How to use this guide
 
-The guide has no reading order.  Simply search for your topic of interest in the pages.  Rookies should search for "rookie".  Topics that apply to only FTC or FRC will be labeled [FTC] or [FRC].
+The guide has no reading order.  Simply search for your topic of interest in the pages.  Rookie topics are labeled with (Rookie).  Topics that apply to only FTC or FRC will be labeled (FTC) or (FRC).
