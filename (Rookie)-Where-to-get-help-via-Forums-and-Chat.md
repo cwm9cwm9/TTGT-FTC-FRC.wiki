@@ -1,3 +1,5 @@
+**For quesitons about the rules:**
+
 Start by checking for an updated manual or rule change notice on the [FirstInspires.org](https://www.firstinspires.org/) website.  To reach these materials, click Programs, then hover over either FIRST Tech Challenge or FIRST Robotics Compeition, then Game & Season.  On the next page, click "Game Materials."
 
 Then, vist the official Q&A forums:
@@ -7,7 +9,7 @@ Then, vist the official Q&A forums:
 Please search to see if your question has already been answered before submitting a question.
 
 
-## ... with questions not about the rules
+**For questions not about the rules:**
 
 There are several places the FTC and FRC community "hangs out".  Any of these communities will happilly answer questions you may have.
 
