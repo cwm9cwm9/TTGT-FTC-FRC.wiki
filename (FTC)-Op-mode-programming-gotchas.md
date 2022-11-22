@@ -1,2 +1,2 @@
-### **opModeActive()** should be replaced with **!isStopRequested()**
+* **opModeActive()** should be replaced with **!isStopRequested()**
 opModeActive() returns _false_ when stop is pressed while in init mode making opModeActive() unusable as a stop detection method during the init phase.
