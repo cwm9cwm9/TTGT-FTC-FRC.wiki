@@ -1,5 +1,5 @@
 ## Critical notes:
-Many advanced path-following libraries use an IMU (Inertial Measurement Init) to measure the robot's pose (that is, location) in the real world and correct the robot's trajectory.  The IMU _**must be parallel to the ground**_ and, if accelerometers are used in the algorithm, _**correctly oriented**_ on the robot, or the IMU will not report correct data.
+Many advanced path-following libraries use an IMU (Inertial Measurement Init) to measure the robot's pose (that is, location) in the real world and correct the robot's trajectory.  The IMU _**must be face-up and parallel to the ground**_ and, if accelerometers are used in the algorithm, _**correctly oriented**_ on the robot, or the IMU will not report correct data.  (With appropriate software/settings changes, the IMU can be mounted in alternate orientations.)
 
 ## Preliminaries:
 
