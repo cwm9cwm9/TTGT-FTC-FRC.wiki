@@ -2,4 +2,4 @@ The [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/) MUS
 
 The REV Hardware Client can't see the robot unless you are wirelessly connected to it.
 
-Sometimes when deployed, the Driver Station app won't start on the control hub.  (Be patient, though, sometimes it just takes a while.)  When that happens, click the "run app" button in the REV Hardware Client.
+In order to automatically start the Robot Controller app once deployed, go to Run->Edit Configurations, then under Launch Options, change Launch: to "Default Activity."
