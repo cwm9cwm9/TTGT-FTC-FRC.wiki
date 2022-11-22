@@ -1,2 +1,2 @@
-## **opModeActive()** should be replaced with **isStopRequested()**
+# **opModeActive()** should be replaced with **isStopRequested()**
 opModeActive() returns _false_ when stop is pressed while in init mode making opModeActive() unusable as a stop detection method during the init phase.  Your robot must be able to exit without timing out from Init mode.  Most programs do not spend much time in Init, but if you do, you must add isStopRequested() tests and exit when requested.  Judges may fail your software inspection if you cannot exit init mode with a stop command.
