@@ -1,3 +1,6 @@
+## Critical notes:
+Many advanced path-following libraries use an IMU (Inertial Measurement Init) to measure the robot's pose (that is, location) in the real world and correct the robot's trajectory.  The IMU _**must be parallel to the ground**_ and, if accelerometers are used in the algorithm, _**correctly oriented**_ on the robot, or the IMU will not report correct data.
+
 ## Preliminaries:
 
 A path tracking and following algorithm enables a robot to travel along a predetermined path.
