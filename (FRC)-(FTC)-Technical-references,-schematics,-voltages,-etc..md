@@ -4,5 +4,8 @@ RoboRio 2.0: https://www.ni.com/docs/en-US/bundle/roborio-20-umanual/page/umanua
 * [("Interfaces")](https://www.ni.com/docs/en-US/bundle/roborio-20-umanual/page/umanual.html#GUID-74E7C894-7034-4A4E-AAD2-5C209D95C8FF__GUID-DC6B76B3-80B2-42C5-B24A-BF2A070CAA19) Pin voltages and pullup/pulldown resistor values
 
 Arduino:
+Each model uses a different processor and has a different schematic.  Luckily, this information is easy to Google.  For example:
 * Uno R3
-* * https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf
+  * [Schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
+  * [Processor data sheet](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
+    * Pin voltages and pullup/pulldown resistor values: Section 28.2, DC Characteristics
