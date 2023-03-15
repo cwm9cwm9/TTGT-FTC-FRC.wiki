@@ -36,7 +36,7 @@ Hardware details:
       * VIH ("input high" voltage range, optional pull-up resistor to Vcc guaranteed between 20k-50k ohms)
         * 3.15v  min (actually 0.6 * Vcc, assuming maximum Vcc of 5.25v for 16 Mhz parts and RoboRio compatibility)
         * 6.0v  max (actually Vcc + 0.5v)
-          * THIS IS A PROBLEM!  THE ROBORIO ONLY GUARANTEES VOH = 2.4v, BUT ARDUINO VIH REQUIRES 3.15v!
+          * THE ROBORIO ONLY GUARANTEES VOH = 2.4v, BUT ARDUINO VIH REQUIRES 3.15v!
       * VOL ("output low" volage range)
         * 0.0v min (implied, no actual value given)
         * 0.5v max (when sinking 5ma or less)
