@@ -6,7 +6,7 @@ I am not in any way an expert in FTC or FRC. It is CRITICAL THAT YOU VERIFY ALL 
 
 ### The purpose of this guide is to:
 
-1. Help rookie teams and coaches know *where* to go and *what* to read.
+1. Help rookie teams and coaches locate information more quickly.
 2. Help you navigate the maze of existing resources.
 4. Provide general knowledge that isn't readily available elsewhere.
 5. Act as a no-frills quick reference.
