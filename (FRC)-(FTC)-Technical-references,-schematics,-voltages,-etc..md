@@ -10,5 +10,5 @@ Arduino:
 Each model uses a different processor and has a different schematic.  Luckily, this information is easy to Google.  For example:
 * Uno R3
   * [Schematic](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
-  * [Processor data sheet](https://www.arduino.cc/en/uploads/Main/Arduino_Uno_Rev3-schematic.pdf)
+  * [Processor data sheet](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
     * Pin voltages and pullup/pulldown resistor values: Section 28.2, DC Characteristics
