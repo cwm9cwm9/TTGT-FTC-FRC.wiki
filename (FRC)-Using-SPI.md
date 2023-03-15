@@ -1,4 +1,5 @@
 RoboRio SPI overview:
+  * There is a voltage incompatibility between the RoboRio output and Arduino input that must be delt with!
   * Fast 4 Mhz transfer rate (vs 400 Khz I2C transfer rate)
   * Supports up to 4 devices using a chip select line to choose which device to communicate with.
   * 3 wires are required for one-way communication, 4 for two-way communication.
