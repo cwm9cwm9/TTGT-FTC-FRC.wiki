@@ -16,4 +16,4 @@ Follow the numbered steps in numbered order:
 etc.
 ```
 
-![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/cwm9cwm9/TTGT-FTC-FRC/main/FRC_Class_Diagram.PlantUML)
+![alternative text](https://[raw.githubusercontent.com/cwm9cwm9/TTGT-FTC-FRC/main/FRC_Class_Diagram.PlantUML](https://raw.githubusercontent.com/cwm9cwm9/TTGT-FTC-FRC/main/FRC_Class_Diagram.PlantUML))
